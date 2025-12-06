@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@200;300;400;600;700;900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+
+    <main class="page-card">
+
+        <div class="container my-5 text-center">
+            <div class=" group m-auto w-75 p-2">
+                <h1 class=" text-center m-3">Smart Login System</h1>
+                <div class="form-floating mb-3 ">
+                    <input type="text" class="form-control " oninput="validateAllItem(this)" id="userName"
+                        placeholder="Enter Your Name">
+                    <label for="userName">Enter Your name</label>
+                </div>
+                <div class="form-floating mb-3">
+                    <input type="email" class="form-control" id="userEmail" oninput="validateAllItem(this)"
+                        placeholder="name@example.com">
+                    <label for="userEmail"> Enter Your email </label>
+                </div>
+                <div class="form-floating">
+                    <input type="password" class="form-control my-3" oninput="validateAllItem(this)" id="userPassword"
+                        placeholder="Password">
+                    <label for="userPassword">Enter Your password</label>
+                </div>
+                <div class="alert text-center text-danger d-none" id="alertFalse">
+                    <small>All inputs is required</small>
+                </div>
+                <div class="alert  text-center d-none" id="alertTrue">
+                    <small>Success</small>
+                </div>
+                <button id="signUpBtn" onclick="submitData()" class="btn btn-outline-info w-100 my-3">Sign Up</button>
+                <p class="text-white text-center">You have an account?
+                    <a class="text-white" id="Link" href="#" onclick="switchForm()"> Signin</a>
+                       
+                </p>
+            
+            </div>
+        </div>
+
+
+    </main>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="JS/bootstrap.bundle.min.js"></script>
+    <script src="JS/script.js"></script>
+</body>
+
+</html>

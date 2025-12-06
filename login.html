@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/main.css">
+    <title>Login</title>
+</head>
+<body>
+   
+    <main class="page-card">
+
+        <div class="container my-5 text-center">
+            <div class=" group m-auto w-75 p-2">
+                <h1 class=" text-center m-3">Smart Login System</h1>
+                
+                <div class="form-floating mb-3">
+                    <input type="email" class="form-control" id="userEmail" 
+                        placeholder="name@example.com">
+                    <label for="userEmail"> Enter Your email </label>
+                </div>
+                <div class="form-floating">
+                    <input type="password" class="form-control my-3"  id="userPassword"
+                        placeholder="Password">
+                    <label for="userPassword">Enter Your password</label>
+                </div>
+                <div class=" text-center " id="Message">
+                   
+                </div>
+                
+                <button id="signUpBtn"  class="btn btn-outline-info w-100 my-3">Login</button>
+                <p class="text-white text-center">You have an account?
+                    <a class="text-white" id="Link" href="#" onclick="switchForm()"> SignUp</a>
+                       
+                </p>
+            
+            </div>
+        </div>
+
+
+    </main> 
+
+
+
+ <script src="JS/login.js"></script>
+
+</body>
+</html>
